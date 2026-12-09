@@ -38,6 +38,15 @@ body {
   padding: max(1.25rem, env(safe-area-inset-top)) 1.25rem max(1.25rem, env(safe-area-inset-bottom));
 }
 
+/* Mãozinha do mouse em todos os botões clicáveis (o Tailwind v4 usa a seta padrão) */
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]) {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+
 .titulo {
   font-family: var(--font-serif);
   font-weight: 600;
@@ -55,7 +64,7 @@ body {
   color: var(--color-vinho);
   font-weight: 700;
   box-shadow: 0 6px 24px rgba(217, 178, 95, 0.25);
-  transition: transform 0.15s ease, filter 0.15s ease;
+  transition: transform 0.15s ease, filter 0.15s ease, background-color 0.2s ease;
 }
 .botao:active {
   transform: scale(0.97);
@@ -69,6 +78,24 @@ body {
   background: transparent;
   color: var(--color-ouro-claro);
   box-shadow: none;
+}
+
+.botao-vinho {
+  background: var(--color-vinho-claro);
+  color: var(--color-creme);
+}
+
+/* Hover: só em dispositivos com mouse, para não "grudar" no toque do celular */
+@media (hover: hover) {
+  .botao:hover:not(:disabled) {
+    background: linear-gradient(180deg, #fbeab9, var(--color-ouro-claro));
+  }
+  .botao-fantasma:hover:not(:disabled) {
+    background: rgba(217, 178, 95, 0.15);
+  }
+  .botao-vinho:hover:not(:disabled) {
+    background: #7f3043;
+  }
 }
 
 @keyframes tremer {

@@ -94,7 +94,7 @@ export default function Envelope({ onAbrir, onContinuar }: { onAbrir: () => void
               </p>
             ))}
             <div className="mt-8 flex justify-center">
-              <button type="button" className="botao bg-none" style={{ background: "#6b2636", color: "#f7ecd9" }} onClick={onContinuar}>
+              <button type="button" className="botao botao-vinho"onClick={onContinuar}>
                 Ver o que guardei para você
               </button>
             </div>

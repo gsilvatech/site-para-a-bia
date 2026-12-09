@@ -48,7 +48,7 @@ export default function Experience() {
           type="button"
           onClick={musica.alternarMudo}
           aria-label={musica.mudo ? "Ligar o som" : "Desligar o som"}
-          className="fixed right-3 z-50 flex h-9 w-9 items-center justify-center rounded-full bg-black/30 text-base opacity-70 backdrop-blur"
+          className="fixed right-3 z-50 flex h-9 w-9 items-center justify-center rounded-full bg-black/30 text-base opacity-70 backdrop-blur transition-colors hover:bg-black/50"
           style={{ top: "max(1.75rem, calc(env(safe-area-inset-top) + 1.25rem))" }}
         >
           {musica.mudo ? "🔇" : "🔊"}

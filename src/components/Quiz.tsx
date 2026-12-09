@@ -87,7 +87,7 @@ export default function Quiz({ onFim }: { onFim: () => void }) {
                     className={`rounded-2xl border px-5 py-4 text-left text-lg transition ${
                       errada
                         ? "border-vinho-claro/60 bg-vinho-medio/30 text-creme/30 line-through"
-                        : "border-ouro/40 bg-vinho-medio/60 text-creme active:scale-[0.98] active:bg-vinho-claro"
+                        : "border-ouro/40 bg-vinho-medio/60 text-creme hover:bg-vinho-claro/50 active:scale-[0.98] active:bg-vinho-claro"
                     }`}
                   >
                     {q.opcoes[k]}

@@ -54,7 +54,7 @@ export default function Final({ onVerFotos }: { onVerFotos: () => void }) {
               </p>
             ))}
             <p className="titulo mt-8 text-3xl italic">{DESPEDIDA}</p>
-            <p className="mt-2 text-lg">{ASSINATURA}</p>
+            <p className="mt-2 font-serif text-2xl italic">{ASSINATURA}</p>
             <Coracao size={28} className="mx-auto mt-6 text-[#b3283a]" />
           </div>
           <div className="mt-8 flex justify-center">
